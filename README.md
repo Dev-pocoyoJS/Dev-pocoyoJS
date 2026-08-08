@@ -34,15 +34,14 @@ I love building things end-to-end — from backend logic and databases to fronte
 
 ## 📊 GitHub Stats
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical" alt="GitHub Streak" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Dev-pocoyoJS&show_icons=true&theme=radical" alt="GitHub Stats" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dev-pocoyoJS&theme=radical" alt="GitHub Streak" height="150"/>
 </p>
 
 ---
 
 ## 📫 Connect with Me
 <p align="left">
-  <!-- Add your links below -->
-  <a href="#"><img src="https://skillicons.dev/icons?i=discord" title="Discord" alt="https://discord.gg/nightshadow" width="40" height="40"/></a>
-  <a href="#"><img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="https://github.com/Dev-pocoyoJS" width="40" height="40"/></a>
+  <a href="https://discord.gg/nightshadow" target="_blank"><img src="https://skillicons.dev/icons?i=discord" title="Discord" alt="Discord" width="40" height="40"/></a>
+  <a href="https://github.com/Dev-pocoyoJS" target="_blank"><img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="40" height="40"/></a>
 </p>
