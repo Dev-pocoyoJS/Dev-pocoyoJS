@@ -43,6 +43,6 @@ I love building things end-to-end — from backend logic and databases to fronte
 ## 📫 Connect with Me
 <p align="left">
   <!-- Add your links below -->
-  <a href="#"><img src="https://skillicons.dev/icons?i=discord" title="Discord" alt="Discord" width="40" height="40"/></a>
-  <a href="#"><img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" width="40" height="40"/></a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=discord" title="Discord" alt="https://discord.gg/nightshadow" width="40" height="40"/></a>
+  <a href="#"><img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="https://github.com/Dev-pocoyoJS" width="40" height="40"/></a>
 </p>
